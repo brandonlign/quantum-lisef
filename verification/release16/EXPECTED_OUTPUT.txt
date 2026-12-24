@@ -1,0 +1,26 @@
+PASS w1_stabilizer: 16 columns, 6 multiplier rows, 11 positive residuals, nu.rhs = -11520
+PASS w2_stabilizer: 45 columns, 14 multiplier rows, 30 positive residuals, nu.rhs = -374784
+PASS w3_stabilizer: 42 columns, 15 multiplier rows, 28 positive residuals, nu.rhs = -5662720
+PASS w4_A4ge2: 78 columns, 26 multiplier rows, 48 positive residuals, nu.rhs = -7294976
+PASS w5_pure: 72 columns, 24 multiplier rows, 32 positive residuals, nu.rhs = -8192
+PASS: purity, parity and common local-rank lemma.
+7 representatives 43 labelled full-site-marked mass 151110852480 by shortening 151110852480
+8 representatives 1579 labelled full-site-marked mass 784041523937280 by shortening 784041523937280
+[((6, 'marked'), 883), ((6, 'size'), 14), ((7, 'marked'), 21759), ((7, 'size'), 18084), ((7, 'terminal'), 5)]
+terminal length8 bases Counter({83: 1, 156: 1, 174: 1, 788: 1, 1103: 1})
+  m=7 class 83: r = XIIXXYZYI, r' = ZYZXYYZXY
+  m=7 class 156: r = YZZZXXXZY, r' = ZYZIZYXIZ
+  m=7 class 174: r = XIIXXYYIZ, r' = ZYZXYYYZX
+  m=7 class 788: r = YIZZYIZXI, r' = IZIIZXYZZ
+  m=7 class 1103: r = YIZZYIZIZ, r' = IZIIZXYYX
+m=8: core sizes {0: 1565, 8: 7, 10: 6, 12: 1} terminal witnesses 9 visits {'conditional pair visits': 1735851}
+  m=8 class 23: r = YIXXZIYX, r' = IZZZYZZZ
+  m=8 class 46: r = IZXIYZIY, r' = ZIZZZZYZ
+  m=8 class 78: r = XZZYYIIY, r' = IZXZXIZY
+  m=8 class 219: r = XIZXZZIZ, r' = ZXYIIIXX
+  m=8 class 1093: r = YZXYYYZZ, r' = ZYXXIXZX
+  m=8 class 1363: r = XZIXYYXZ, r' = ZXIZXIZZ
+  m=8 class 1363: r = XZXZIZZY, r' = ZZZIYIZZ
+  m=8 class 1374: r = ZXZYZIYX, r' = ZZXXIZXZ
+  m=8 class 1380: r = XZYIXIZY, r' = ZIZXXIYI
+PASS: every label set is ruled out; no [[16,5,5]] code exists (with the [15,5,9] theorem of Bierbrauer et al. for m >= 9)
